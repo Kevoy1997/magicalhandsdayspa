@@ -1166,3 +1166,44 @@
     .animate-delay-1 { animation-delay: 0.15s; opacity: 0; }
     .animate-delay-2 { animation-delay: 0.30s; opacity: 0; }
     .animate-delay-3 { animation-delay: 0.45s; opacity: 0; }
+
+    /* ─── Sticky Mobile Action Bar ─── */
+    .mobile-action-bar { display: none; }
+
+    @media (max-width: 768px) {
+      body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+
+      .mobile-action-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 998;
+        padding-bottom: env(safe-area-inset-bottom);
+        background: var(--white);
+        border-top: 1px solid var(--border);
+        box-shadow: 0 -4px 20px rgba(0,0,0,0.12);
+      }
+
+      .mobile-action {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        min-height: 60px;
+        padding: 10px 4px;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.2;
+        text-align: center;
+      }
+
+      .mobile-action-call { background: var(--white); color: var(--green-deep); }
+      .mobile-action-whatsapp { background: #25D366; color: #0B2E1A; }
+      .mobile-action-book { background: var(--gold); color: var(--green-deep); }
+
+      .mobile-action:active { filter: brightness(0.95); }
+      .mobile-action:focus-visible { outline: 3px solid var(--green-deep); outline-offset: -3px; }
+    }
