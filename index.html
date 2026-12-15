@@ -25,13 +25,20 @@
 
   <!-- Local Business Schema -->
   <script type="application/ld+json">
-  {
+{
     "@context": "https://schema.org",
     "@type": "DaySpa",
+    "@id": "https://magicalhandsdayspa.com/#spa",
     "name": "Magical Hands Day Spa",
-    "description": "Premium massage therapy, skincare, body treatments, and hair services in Negril, Jamaica.",
-    "url": "https://magicalhandsdayspa.com",
+    "description": "Jamaican-owned day spa in Negril offering massage therapy, skincare, body treatments and hair services, with free pickup from Negril hotels and Airbnbs.",
+    "url": "https://magicalhandsdayspa.com/",
     "foundingDate": "2018",
+    "image": "https://magicalhandsdayspa.com/images/GetPaidStock.com-620cb34566e87.jpg",
+    "telephone": "+1-876-995-6815",
+    "email": "magicalhandsdayspa@gmail.com",
+    "priceRange": "$25-$170",
+    "currenciesAccepted": "USD",
+    "paymentAccepted": "Cash",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Board Walk Shopping Village, Shop 24, Norman Manley Boulevard",
@@ -39,9 +46,270 @@
       "addressRegion": "Westmoreland",
       "addressCountry": "JM"
     },
-    "telephone": "+1-876-995-6815",
-    "email": "magicalhandsdayspa@gmail.com",
-    "sameAs": ["https://www.facebook.com/magicalHandsSpa"]
+    "areaServed": {
+      "@type": "City",
+      "name": "Negril"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/magicalHandsSpa",
+      "https://magicalhandsdayspa.setmore.com/"
+    ],
+    "potentialAction": {
+      "@type": "ReserveAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://magicalhandsdayspa.setmore.com/",
+        "actionPlatform": [
+          "https://schema.org/DesktopWebPlatform",
+          "https://schema.org/MobileWebPlatform"
+        ]
+      },
+      "result": {
+        "@type": "Reservation",
+        "name": "Book a treatment"
+      }
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Spa treatments",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Deep Tissue Massage"
+          },
+          "price": 80,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=7b0a927c-28d4-483c-92e1-3190906bcb45&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Classic Swedish Massage"
+          },
+          "price": 65,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=73f6b0d0-4835-4467-87f3-06473a0e1681&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Couples Massage"
+          },
+          "price": 170,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=c502f476-2612-4f4e-91b8-90cb2e906378&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Flaming Oil Massage"
+          },
+          "price": 80,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=3a998633-62b1-4d57-9a90-15936f9692a4&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hot Stone Reflexology"
+          },
+          "price": 65,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=352aaad4-c20e-4e78-94da-6bd21ca07654&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Facial with LED Light Therapy"
+          },
+          "price": 80,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=0f753c64-e8bd-44b8-8999-3f1514156642&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Body Scrub"
+          },
+          "price": 110,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=3a0435fb-99d8-4962-8186-25da2d33887f&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Body Wrap"
+          },
+          "price": 120,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=808ef298-4e53-4719-8c37-b6e91e2bf904&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Gel Manicure & Pedicure"
+          },
+          "price": 90,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=3d016ad1-8abd-4aa2-9b9a-7265fa6fb44e&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hair Braiding"
+          },
+          "price": 80,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=time-slot&products=96505258-89fe-4117-a001-d43d77b96905&type=service&staff=lsp2vlHVy5hg0sY1O2QZ9CqZI7loxRZe&staffSelected=true"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Aloe Vera Massage"
+          },
+          "price": 60,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=c5dfb9bc-2ba3-4499-a31a-c8b876441545&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "4 Hand Massage"
+          },
+          "price": 130,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=3a954d84-49fa-42da-b0a1-b510a8d67512&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Aromatherapy"
+          },
+          "price": 100,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=f63fb2c7-2281-415d-82be-dfa2260ac2b3&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "C.B.D Massage"
+          },
+          "price": 120,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=301b41fa-45c4-4245-9de9-98c3fec12b72&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hot Stone Massage"
+          },
+          "price": 100,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=2347927c-759c-4138-9a2a-42101d147e92&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Sports Massage"
+          },
+          "price": 100,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=94ccd466-1531-426a-b092-4cefa2d10f46&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Cupping Massage"
+          },
+          "price": 140,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=e68e1add-76d0-433e-902e-b33e15efe243&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Aroma Fusion Body Scrub"
+          },
+          "price": 125,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=03395c20-64a2-4ef5-b508-e9b22a1ae44a&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Magical Facials"
+          },
+          "price": 65,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=e1dec9f8-b98a-490a-90bc-1f363a6b1c3a&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Face Scrub"
+          },
+          "price": 50,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=time-slot&products=56e8371c-dda1-435e-8ab6-85dd633acf89&type=service&staff=aYYe5w2vaM8BgDGmuX7vPJWq3asqhOeP&staffSelected=true"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Manicure"
+          },
+          "price": 25,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=15bc5ab4-57f9-4660-a453-48ce56b84a59&type=service"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Pedicure"
+          },
+          "price": 35,
+          "priceCurrency": "USD",
+          "url": "https://magicalhandsdayspa.setmore.com/book?step=staff&products=2d4f81db-61ad-4a9b-a223-8bfa5adfde17&type=service"
+        }
+      ]
+    }
   }
   </script>
 
