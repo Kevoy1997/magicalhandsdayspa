@@ -1,0 +1,25 @@
+# Old WordPress-era paths -> current one-page sections (301)
+/about            /#about        301
+/about/           /#about        301
+/about-us         /#about        301
+/about-us/        /#about        301
+/contact          /#contact      301
+/contact/         /#contact      301
+/contact-us       /#contact      301
+/contact-us/      /#contact      301
+/services         /#services     301
+/services/        /#services     301
+/services/*       /#services     301
+/massage          /#services     301
+/massage/         /#services     301
+/massage/*        /#services     301
+/team             /#team         301
+/team/            /#team         301
+/reviews          /#testimonials 301
+/reviews/         /#testimonials 301
+/testimonials     /#testimonials 301
+/testimonials/    /#testimonials 301
+/book             https://magicalhandsdayspa.setmore.com/ 301
+/book/            https://magicalhandsdayspa.setmore.com/ 301
+/booking          https://magicalhandsdayspa.setmore.com/ 301
+/booking/         https://magicalhandsdayspa.setmore.com/ 301
