@@ -42,6 +42,10 @@
     function animateCounter(el) {
       const target = parseInt(el.dataset.target);
       const suffix = target === 100 ? '%' : '+';
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        el.textContent = target + suffix;
+        return;
+      }
       const duration = 1600;
       const start = performance.now();
 
