@@ -568,6 +568,35 @@
       gap: 8px;
     }
 
+    .duration-toggle {
+      display: flex;
+      gap: 4px;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 4px;
+      margin-top: 16px;
+    }
+
+    .duration-option {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 7px 0;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .duration-option.is-active {
+      background: var(--green-deep);
+      color: var(--white);
+    }
+
+
     /* ─── Team ─── */
     .team {
       padding: 96px 0;

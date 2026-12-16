@@ -78,3 +78,27 @@
       btn.textContent = '✓ Subscribed!';
       btn.disabled = true;
     }
+
+    // ── Duration toggle (60 / 90 min services) ──
+    document.querySelectorAll('.duration-toggle').forEach((toggle) => {
+      const card = toggle.closest('.service-card');
+      if (!card) return;
+      const priceEl = card.querySelector('.service-price');
+      const durationEl = card.querySelector('.service-duration');
+      const bookEl = card.querySelector('.service-book');
+      toggle.querySelectorAll('.duration-option').forEach((option) => {
+        option.addEventListener('click', () => {
+          toggle.querySelectorAll('.duration-option').forEach((o) => o.classList.remove('is-active'));
+          option.classList.add('is-active');
+          if (priceEl) priceEl.textContent = option.dataset.price;
+          if (durationEl) {
+            durationEl.childNodes.forEach((node) => {
+              if (node.nodeType === Node.TEXT_NODE && node.textContent.trim()) {
+                node.textContent = '\n                  ' + option.dataset.duration + '\n                ';
+              }
+            });
+          }
+          if (bookEl) bookEl.setAttribute('href', option.dataset.url);
+        });
+      });
+    });
